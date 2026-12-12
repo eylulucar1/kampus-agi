@@ -1,0 +1,39 @@
+# Visual Studio derleme çıktıları
+.vs/
+x64/
+x86/
+Win32/
+Debug/
+Release/
+*/x64/
+Campus_R.*/
+*.user
+*.suo
+*.aps
+*.ipch
+*.pdb
+*.ilk
+*.obj
+*.exe
+*.metagen
+*.tlog
+*.log
+
+# Eski yedek klasörleri
+yedek_*/
+
+# Kişisel / kullanım verisi (her kurulum kendi oluşturur)
+data/accounts.csv
+data/settings.txt
+data/kayit_defteri.csv
+data/student_registry.csv
+data/users_trust_score.csv
+data/active_reservations.json
+data/barter_items.json
+data/gui_reservations.json
+data/gui_barter.json
+data/duyurular.txt
+data/photos/
+data/kurum/rezervasyonlar.json
+data/kurum/takas.json
+data/kurum/guven_puanlari.csv

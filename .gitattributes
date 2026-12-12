@@ -1,0 +1,3 @@
+# Dosyalar Visual Studio'nun kaydettiği hâliyle (CRLF, kodlama) aynen saklansın
+* -text
+*.md text eol=lf

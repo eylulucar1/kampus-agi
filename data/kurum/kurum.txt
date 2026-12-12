@@ -1,0 +1,6 @@
+﻿ad=İstanbul Medeniyet Üniversitesi
+kampus=Göztepe (Kuzey + Güney)
+harita=imu_goztepe.png
+olcek=1
+genislik=1220
+yukseklik=600
